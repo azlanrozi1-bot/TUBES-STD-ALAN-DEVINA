@@ -13,7 +13,7 @@ adrParent createParent(string id, string judul, string jam) {
     p->next = NULL;
     return p;
 }
-
+// ini insert parent uy
 void insertParent(ListFilm &L, adrParent p) {
     if (L.first == NULL) {
         L.first = p;
