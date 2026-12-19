@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1796612616 source:c:\users\legion\onedrive\documents\praktikum\tubes\main.cpp
+	"Tubes.h"
+
+1797586392 c:\users\legion\onedrive\documents\praktikum\tubes\tubes.h
+	<iostream>
+	<string>
+
+1797586386 source:c:\users\legion\onedrive\documents\praktikum\tubes\tubes.cpp
+	"Tubes.h"
+
